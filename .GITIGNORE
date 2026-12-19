@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 .vscode/
+est_republicain/
+.mypy_cache/
